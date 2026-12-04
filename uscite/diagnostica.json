@@ -1,133 +1,66 @@
 {
- "updated": "2026-12-03T04:22:13.607Z",
- "panini": [
-  {
-   "url": "https://www.panini.it/shp_ita_it/jinbocho-sisters-1-mkara001isbn-it08.html",
-   "bytes": 326791,
-   "title": "Jinbocho Sisters 1 | Panini",
-   "og": "Jinbocho&#x20;Sisters&#x20;1",
-   "ogImage": "https://www.panini.it/media/catalog/product/m/k/mkara001isbn_0.jpg?quality=80&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=265&amp;width=265&amp;canvas=265:265",
-   "ldjson": "\n    {\"@context\":\"https://schema.org/\",\"@type\":\"Product\",\"name\":\"Jinbocho Sisters 1\",\"image\":\"https://www.panini.it/media/catalog/product/m/k/mkara001isbn_0.jpg\",\"description\":\"<p>DALL’AUTRICE DI SING “YESTERDAY” FOR ME, LA STORIA DI TRE SORELLE NEL QUARTIERE DELLE LIBRERIE PIÙ GRANDE DEL MONDO<br>&nbsp;</p><p>Jinbocho si trova a Tokyo ed è in questo luogo che le sorelle Karakida si trasferiscono per prendersi cura della libreria del nonno, inseguendo sogni e sfide personali. Sarà Tsugumi, introversa e un po’ schiva, a gestirla…</p>\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Panini\"},\"itemCondition\":\"https://schema.org/NewCondition\",\"url\":\"https://www.panini.it/shp_ita_it/jinbocho-sisters-1-mkara001isbn-it08.html\",\"offers\":{\"@type\":\"Offer\",\"@context\":\"https://schema.org/\",\"price\":6.65,\"availability\":\"https://schema.org/InStock\",\"priceCurrency\":\"EUR\",\"priceValidUntil\":\"2154-12-30 22:00:00\",\"url\":\"https://www.panini.it/shp_ita_it/jinbocho-sisters-1-mkara001isbn-it08.html\",\"gtin13\":null}}",
-   "near": [
-    "ys Rat-Man Conan Harry Potter Universe Peanuts Tipologia Panini Comics Pocket Variant ed Esclusive Edizioni da Collezion",
-    " Informazioni Autori: Kei Toume Data di uscita: 9 mag 2024 Tipo prodotto: Fumetti Pagine: 192 Formato: 13X18 Contiene: K",
-    "cita: 9 mag 2024 Tipo prodotto: Fumetti Pagine: 192 Formato: 13X18 Contiene: Karakida-ke no kosho gurashi 1 Rilegatura: ",
-    "2024 Tipo prodotto: Fumetti Pagine: 192 Formato: 13X18 Contiene: Karakida-ke no kosho gurashi 1 Rilegatura: Brossurato +",
-    "racover Interni: Bianco e Nero / Colori ISBN: 9788828785590 Il prodotto è consegnabile nei seguenti paesi: Italia, San M"
-   ]
-  },
-  {
-   "url": "https://www.panini.it/shp_ita_it/food-wars-cofanetto-1-mfood001isbnc-it08.html",
-   "bytes": 473800,
-   "title": "Food Wars – Cofanetto 1 | Panini",
-   "og": "Food&#x20;Wars&#x20;&#x2013;&#x20;Cofanetto&#x20;1",
-   "ogImage": "https://www.panini.it/media/catalog/product/m/f/mfood001isbnc_0.jpg?quality=80&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=265&amp;width=265&amp;canvas=265:265",
-   "ldjson": "\n    {\"@context\":\"https://schema.org/\",\"@type\":\"Product\",\"name\":\"Food Wars – Cofanetto 1\",\"image\":\"https://www.panini.it/media/catalog/product/m/f/mfood001isbnc_0.jpg\",\"description\":\"<p>LA PIÙ DURA E RIGOROSA ACCADEMIA CULINARIA DEL GIAPPONE<br>Il modo migliore per leggere le avventure dell’aspirante chef Soma Yukihira? Ovviamente il cofanetto speciale che raccoglie i primi sei numeri di Food Wars: quasi milleduecento pagine del celebre manga di cucina in una nuova edizione riveduta e corretta. In omaggio un’esclusiva cartolina disponibile solo con la prima tiratura del cofanetto!</p>\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Panini\"},\"itemCondition\":\"https://schema.org/NewCondition\",\"url\":\"https://www.panini.it/shp_ita_it/food-wars-cofanetto-1-mfood001isbnc-it08.html\",\"offers\":{\"@type\":\"Offer\",\"@context\":\"https://schema.org/\",\"price\":39.9,\"availability\":\"https://schema.org/InStock\",\"priceCurrency\":\"EUR\",\"priceValidUntil\":\"2154-12-30 23:00:00\",\"url\":\"https://www.panini.it/shp_ita_it/food-wars-cofanetto-1-mfood001isbnc-it08.html\",\"gtin13\":null}}",
-   "near": [
-    "ys Rat-Man Conan Harry Potter Universe Peanuts Tipologia Panini Comics Pocket Variant ed Esclusive Edizioni da Collezion",
-    "umeri di Food Wars: quasi milleduecento pagine del celebre manga di cucina in una nuova edizione riveduta e corretta. In",
-    "etta. In omaggio un’esclusiva cartolina disponibile solo con la prima tiratura del cofanetto! Mostra di più Mostra meno ",
-    "formazioni Autori: Yuto Tsukuda Data di uscita: 31 ott 2024 Tipo prodotto: Fumetti Pagine: 0 Formato: 0X0 Contiene: Food",
-    "ita: 31 ott 2024 Tipo prodotto: Fumetti Pagine: 0 Formato: 0X0 Contiene: Food Wars 1/6 Rilegatura: Nessuna Interni: Colo",
-    "t 2024 Tipo prodotto: Fumetti Pagine: 0 Formato: 0X0 Contiene: Food Wars 1/6 Rilegatura: Nessuna Interni: Colori ISBN: 9",
-    "1/6 Rilegatura: Nessuna Interni: Colori ISBN: 9788828778042 Il prodotto è consegnabile nei seguenti paesi: Italia, San M"
-   ]
-  },
-  {
-   "url": "https://www.panini.it/shp_ita_it/blame-master-edition-white-3-mblmu003isbn-it08.html",
-   "bytes": 345765,
-   "title": "Blame! Master Edition – White 3 | Panini",
-   "og": "Blame&#x21;&#x20;Master&#x20;Edition&#x20;&#x2013;&#x20;White&#x20;3",
-   "ogImage": "https://www.panini.it/media/catalog/product/M/B/MBLMU003ISBN_0.jpg?quality=80&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=265&amp;width=265&amp;canvas=265:265",
-   "ldjson": "\n    {\"@context\":\"https://schema.org/\",\"@type\":\"Product\",\"name\":\"Blame! Master Edition – White 3\",\"image\":\"https://www.panini.it/media/catalog/product/M/B/MBLMU003ISBN_0.jpg\",\"description\":\"<p>Le 360 pagine del terzo volume di Blame! Master Edition ci trasportano nel pieno della saga. Safeguard, esseri di silicio e mille altri nemici di ogni forma e natura… Non c’è davvero un attimo di tregua per Killy!</p>\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Panini\"},\"itemCondition\":\"https://schema.org/NewCondition\",\"url\":\"https://www.panini.it/shp_ita_it/blame-master-edition-white-3-mblmu003isbn-it08.html\",\"offers\":{\"@type\":\"Offer\",\"@context\":\"https://schema.org/\",\"price\":17.1,\"availability\":\"https://schema.org/InStock\",\"priceCurrency\":\"EUR\",\"priceValidUntil\":\"2154-12-30 22:00:00\",\"url\":\"https://www.panini.it/shp_ita_it/blame-master-edition-white-3-mblmu003isbn-it08.html\",\"gtin13\":null}}",
-   "near": [
-    "ys Rat-Man Conan Harry Potter Universe Peanuts Tipologia Panini Comics Pocket Variant ed Esclusive Edizioni da Collezion",
-    " Club. Scopri di più Descrizione Le 360 pagine del terzo volume di Blame! Master Edition ci trasportano nel pieno della ",
-    "ormazioni Autori: Tsutomu Nihei Data di uscita: 29 ago 2024 Tipo prodotto: Fumetti Pagine: 360 Formato: 18X26 Contiene: ",
-    "ita: 29 ago 2024 Tipo prodotto: Fumetti Pagine: 360 Formato: 18X26 Contiene: Blame! Master Edition 3 Rilegatura: Brossur",
-    "2024 Tipo prodotto: Fumetti Pagine: 360 Formato: 18X26 Contiene: Blame! Master Edition 3 Rilegatura: Brossurato + sovrac",
-    "Brossurato + sovracover Interni: Colori ISBN: 9788828792833 Il prodotto è consegnabile nei seguenti paesi: Italia, San M"
-   ]
-  }
- ],
+ "updated": "2026-12-04T05:37:36.549Z",
+ "panini": [],
  "paniniVuote": [],
  "dynit": [
   {
-   "name": "Pokemon: Pikachu Neon (T-Shirt Bambino 7-8 Years)",
-   "cats": "",
-   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Abbigliamento · Marca: Fashion UK · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 23/08/2021",
+   "name": "Kocha Agasawa &#8211; The Ramparts Of Ice #01",
+   "cats": "Manga manga Prossime Uscite prossime-uscite",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 18/03/2027",
    "brands": ""
   },
   {
-   "name": "Mio Vicino Totoro (Il)",
-   "cats": "Anime anime Dvd dvd",
-   "attrs": "Numero supporti: 1 · Durata: 83 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Lucky Red · Formato video: Wide Screen · Formato audio: Dolby Digital Stereo · Anno: 1988 · Genere: Animazione giapponese · Regista: Hayao Miyazaki · Altri ruoli:  · Lingue: Giapponese,Italiano · Sottotitoli: Italiano,Italiano per i non udenti · Contenuti extra:  · Data di uscita: 04/12/2012",
+   "name": "Kasumi Yasuda &#8211; Fool Night #12",
+   "cats": "Manga manga Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Manga uscite-prossimo-trimestre-manga",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm: Non classificato · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 10/02/2027",
    "brands": ""
   },
   {
-   "name": "Starcrash &#8211; Scontri Stellari Oltre La Terza Dimensione",
-   "cats": "Dvd dvd Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 94 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Rustblade · Formato video: Wide Screen · Formato audio: Stereo · Anno: 1978 · Genere: Film - Fantascienza · Regista: Luigi Cozzi · Altri ruoli: Nadia Cassini,David Hasselhoff,Caroline Munro,Christopher Plummer · Lingue: Francese,Inglese,Italiano,Spagnolo · Sottotitoli: Francese,Inglese,Italiano,Portoghese,Spagnolo · Contenuti extra: Documentario,Making Of,Scene Eliminate,Spot,Storyboard · Data di uscita: 25/11/2026",
+   "name": "Invasione Degli Astromostri (L&#8217;)",
+   "cats": "Dvd dvd Live Action live-action",
+   "attrs": "Numero supporti: 1 · Durata: 94 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 1965 · Genere: Film - Fantascienza · Regista: Ishiro Honda · Altri ruoli: Nick Adams,Akira Takarada · Lingue: Giapponese,Italiano · Sottotitoli: Italiano · Contenuti extra: Photogallery,Trailers · Data di uscita: 28/06/2010",
    "brands": ""
   },
   {
-   "name": "Marvel: Rei Toys &#8211; Spidey Veicolo Lancia Dardi &#8211; Miles Morales",
-   "cats": "Macchinine macchinine Merchandising merchandising",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Rei Toys · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 30/09/2024",
-   "brands": ""
-  },
-  {
-   "name": "Konga: Terrore Su Londra",
+   "name": "Creator (The)",
    "cats": "Blu-Ray blu-ray Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 89 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Golem Video · Formato video: Wide Screen · Formato audio: PCM · Anno: 1961 · Genere: Film - Fantascienza · Regista: John Lemont · Altri ruoli: Claire Gordon,Michael Gough · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra: Photogallery,Trailers · Data di uscita: 11/11/2026",
+   "attrs": "Numero supporti: 1 · Durata: 133 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Walt Disney Company (The) · Formato video: Wide Screen · Formato audio:  · Anno: 2023 · Genere: Film - Fantascienza · Regista: Gareth Edwards · Altri ruoli: Ralph Ineson,John David Washington,Ken Watanabe · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 04/11/2026",
    "brands": ""
   },
   {
-   "name": "Terrore Sul Mondo (Il)",
-   "cats": "Dvd dvd Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 75 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video: Full Screen · Formato audio: Dolby Digital 5.1 · Anno: 1956 · Genere: Film - Horror · Regista: John Sherwood · Altri ruoli: Jeff Morrow,Gregg Palmer,Rex Reason,Leigh Snowden · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra: Commento Audio,Photogallery,Trailers · Data di uscita: 05/06/2012",
+   "name": "Pusheen: Pusheen (Xl Plush Pencil Case / Portamatite)",
+   "cats": "Astucci astucci Merchandising merchandising",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Pyramid · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 13/05/2025",
    "brands": ""
   },
   {
-   "name": "Lost Souls &#8211; La Profezia",
-   "cats": "Dvd dvd Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 93 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Nexo Digital · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 2000 · Genere: Film - Horror · Regista: Janusz Kaminski · Altri ruoli: Philip Baker Hall,Ben Chaplin,John Hurt,Jan A. P. Kaczmarek,Elias Koteas,Winona Ryder,Sarah Wynter · Lingue: Inglese,Italiano · Sottotitoli: Inglese,Italiano · Contenuti extra: Casting,Commento Audio,Scene Eliminate,Trailers · Data di uscita: 18/12/2006",
+   "name": "Satoru Kosaki &#8211; Beastars / O.S.T. (Deluxe Edition) (3 Lp)",
+   "cats": "Anime anime Lp lp",
+   "attrs": "Numero supporti: 3 · Durata: 0 · Vm:  · Origine: Italia · Formato: Vinile · Marca: Anime · Formato video:  · Formato audio:  · Anno: 0 · Genere: Musica: Anime Soundtrack · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 28/07/2021",
    "brands": ""
   },
   {
-   "name": "Kill Command (Sci-Fi Project)",
-   "cats": "Blu-Ray blu-ray Live Action live-action",
-   "attrs": "Numero supporti: 0 · Durata: 0 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Blue Swan · Formato video: Wide Screen · Formato audio:  · Anno: 2016 · Genere: Film - Fantascienza · Regista: Steven Gomez · Altri ruoli: David Ajala,Vanessa Kirby,Thure Lindhardt · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 19/07/2018",
+   "name": "Studio Ghibli: Semic &#8211; My Neighbor Totoro &#8211; Cat Bus (Mini Portamonete)",
+   "cats": "Merchandising merchandising Portamonete portamonete",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Semic · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 07/11/2018",
    "brands": ""
   },
   {
-   "name": "Mad Max &#8211; Oltre La Sfera Del Tuono",
-   "cats": "Blu-Ray blu-ray Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 102 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Warner Home Video · Formato video:  · Formato audio:  · Anno: 1985 · Genere: Film - Fantascienza · Regista: George Miller · Altri ruoli: Mel Gibson,Maurice Jarre,George Ogilvie,Tina Turner · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 15/04/2015",
+   "name": "Gabby&#8217;s Dollhouse: Spin Master &#8211; Le Stanze Della Casa- Stanza Di Carlita",
+   "cats": "Giocattoli giocattoli Merchandising merchandising",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Spin Master · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 06/06/2023",
    "brands": ""
   },
   {
-   "name": "Dc Comics: ABYstyle &#8211; Batman (Mug 3D / Tazza)",
-   "cats": "Merchandising merchandising Tazze 3D Shaped tazze-3d-shaped",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: ABYstyle · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 07/09/2017",
+   "name": "Yuki Kanamaru &#8211; More Than A Married Couple But Not Lovers #01",
+   "cats": "Manga manga Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Manga uscite-prossimo-trimestre-manga",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 20/01/2027",
    "brands": ""
   },
   {
-   "name": "Spy X Family: Plastoy &#8211; Anya &#038; Bond Forger (Money Box / Salvadanaio)",
-   "cats": "Merchandising merchandising Salvadanai salvadanai",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Plastoy · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 31/07/2024",
-   "brands": ""
-  },
-  {
-   "name": "Demon Slayer: Funko Pop! Animation &#8211; Inosuke Hashibira (Vinyl Figure 870)",
-   "cats": "Merchandising merchandising",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Funko · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 20/10/2021",
-   "brands": ""
-  },
-  {
-   "name": "Noble NN4536 &#8211; Dc Comics: Batman &#8211; Dark Knight (Set Da Collezione)",
-   "cats": "Merchandising merchandising Replica replica",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Noble Collection · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 28/03/2018",
+   "name": "Angyaman &#8211; Red Cat Ramen #13",
+   "cats": "Manga manga Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Manga uscite-prossimo-trimestre-manga",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 13/01/2027",
    "brands": ""
   },
   {
@@ -137,27 +70,27 @@
    "brands": ""
   },
   {
-   "name": "Casa (La) &#8211; Il Rogo Del Male",
-   "cats": "Dvd dvd Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 112 · Vm: Vietato ai minori di anni 14 · Origine: Italia · Formato: DVD · Marca: Sony Pictures · Formato video: Wide Screen · Formato audio:  · Anno: 2026 · Genere: Film - Horror · Regista: Sebastien Vanicek · Altri ruoli: Luciane Buchanan,Tandi Wright,Souheila Yacoub · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 21/10/2026",
+   "name": "Vampiro Del Pianeta Rosso (Il)",
+   "cats": "Dvd dvd Live Action live-action",
+   "attrs": "Numero supporti: 1 · Durata: 75 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 1967 · Genere: Film - Horror · Regista: Roger Corman · Altri ruoli: Paul Birch,Beverly Garland · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra: Filmografia / Biografia,Photogallery,Trailers · Data di uscita: 19/01/2012",
    "brands": ""
   },
   {
-   "name": "Allegiant &#8211; The Divergent Series (SE)",
-   "cats": "Blu-Ray blu-ray Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Eagle Pictures · Formato video:  · Formato audio:  · Anno: 2016 · Genere: Film - Fantascienza · Regista: Robert Schwentke · Altri ruoli: Theo James,Miles Teller,Naomi Watts,Shailene Woodley · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 03/08/2016",
+   "name": "Tokyo Ghoul: Level42 &#8211; Playmat Blue Kaneki",
+   "cats": "Desk Mat desk-mat Merchandising merchandising",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Level42 · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 01/04/2026",
    "brands": ""
   },
   {
-   "name": "X-Men: Le Origini &#8211; Wolverine",
-   "cats": "Blu-Ray blu-ray Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 107 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Walt Disney Company (The) · Formato video: Wide Screen · Formato audio:  · Anno: 2009 · Genere: Film - Fantascienza · Regista: Gavin Hood · Altri ruoli: Harry Gregson - Williams,Danny Huston,Hugh Jackman,Ryan Reynolds,Liev Schreiber · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 14/10/2026",
+   "name": "Fullmetal Alchemist: La Sacra Stella Di Milos (First Press) (4K Ultra Hd+Blu-Ray)",
+   "cats": "Anime anime Blu-Ray 4K blu-ray-4k Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Anime uscite-prossimo-trimestre-anime",
+   "attrs": "Numero supporti: 2 · Durata: 110 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray 4K Uhd · Marca: Dynit · Formato video: Wide Screen · Formato audio: DTS · Anno: 0 · Genere: Animazione giapponese · Regista: Kazuya Murata · Altri ruoli:  · Lingue: Giapponese,Italiano · Sottotitoli: Italiano · Contenuti extra: Booklet,Featurette,Making Of,Trailers · Data di uscita: 17/02/2027",
    "brands": ""
   },
   {
-   "name": "Pokemon &#8211; Mug &#8211; 320 Ml &#8211; Pikachu Electric Type",
-   "cats": "Merchandising merchandising Tazze tazze",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: ABYstyle · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 20/11/2023",
+   "name": "New Dawn (A) (First Press)",
+   "cats": "Anime anime Blu-Ray blu-ray Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Anime uscite-prossimo-trimestre-anime",
+   "attrs": "Numero supporti: 1 · Durata: 75 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Dynit · Formato video: Wide Screen · Formato audio: DTS · Anno: 2026 · Genere: Animazione giapponese · Regista: Yoshitoshi Shinomiya · Altri ruoli:  · Lingue: Giapponese,Italiano · Sottotitoli: Italiano · Contenuti extra: Booklet,Poster,Trailers · Data di uscita: 09/12/2026",
    "brands": ""
   },
   {
@@ -167,9 +100,21 @@
    "brands": ""
   },
   {
-   "name": "Jolly Killer",
-   "cats": "Dvd dvd Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 89 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 1985 · Genere: Film - Horror · Regista: George Dugdale · Altri ruoli: Harry Manfredini,Caroline Munro,Simon Scuddamore,Donna Yeager · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra: Photogallery,Trailers · Data di uscita: 05/03/2013",
+   "name": "Sepolto Vivo",
+   "cats": "Blu-Ray blu-ray Live Action live-action",
+   "attrs": "Numero supporti: 1 · Durata: 78 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Pulp Video · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 1962 · Genere: Film - Horror · Regista: Roger Corman · Altri ruoli: Heather Angel,Hazel Court,Ray Milland · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra: Dietro Le Quinte,Interviste,Photogallery,Trailers · Data di uscita: 24/01/2013",
+   "brands": ""
+  },
+  {
+   "name": "Lars Von Trier: La Trilogia Europea (3 Blu-Ray)",
+   "cats": "Blu-Ray blu-ray Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
+   "attrs": "Numero supporti: 3 · Durata: 0 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Movies Inspired · Formato video: Wide Screen · Formato audio:  · Anno: 1984 · Genere: Film - Drammatico,Film - Giallo/Thriller,Film - Horror · Regista: Lars Von Trier · Altri ruoli: Jean-Marc Barr,Eddie Constantine,Michael Helphick,Udo Kier,Barbara Sukowa,Lars Von Trier,Niels Vorsel,Jerold Wells · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 30/09/2026",
+   "brands": ""
+  },
+  {
+   "name": "Teenage Mutant Ninja Turtles: Super7 &#8211; Reaction Figure &#8211; Raphael (Mutagen Ooze)",
+   "cats": "Action Figures action-figures Merchandising merchandising",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Super7 · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 01/01/1900",
    "brands": ""
   },
   {
@@ -179,27 +124,33 @@
    "brands": ""
   },
   {
-   "name": "Follia Di Barbablu (La): Special Edition &#8211; Restaurato In Hd",
-   "cats": "Dvd dvd Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 69 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Sinister Film · Formato video: Full Screen · Formato audio: Dolby Digital Stereo · Anno: 1944 · Genere: Film - Horror · Regista: Edgar G. Ulmer · Altri ruoli: Nils Asther,John Carradine,Jean Parker · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra: Featurette · Data di uscita: 23/09/2026",
+   "name": "Kanekiru Kogitsune &#8211; Re:Monster #01",
+   "cats": "Manga manga",
+   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Magic Press · Formato video:  · Formato audio:  · Anno: 0 · Genere: Libri - Manga · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 18/05/2023",
    "brands": ""
   },
   {
-   "name": "Nikaido Aya / Agatha Christie &#8211; E Poi Non Rimase Nessuno #02",
-   "cats": "Libri libri Manga manga Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Mondadori · Formato video:  · Formato audio:  · Anno: 0 · Genere: Libri - Manga · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 13/10/2026",
+   "name": "Nao Maita – Dealing With Mikadono Sisters Is A Breeze #01 &#8211; VARIANT",
+   "cats": "Manga manga Novità novita Prossime Uscite prossime-uscite",
+   "attrs": "Data di uscita: 28/10/2026 · Genere: Libri - Manga · Numero supporti: 1 · Origine: Italia · Tassazione: Esente art.74 · Formato: Libri",
    "brands": ""
   },
   {
-   "name": "Nikaido Aya / Agatha Christie &#8211; E Poi Non Rimase Nessuno #01",
-   "cats": "Libri libri Manga manga Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Mondadori · Formato video:  · Formato audio:  · Anno: 0 · Genere: Libri - Manga · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 13/10/2026",
+   "name": "Ryu Horie / So-He Inaba &#8211; The Isekai Editor Box (Volumi 01-04)",
+   "cats": "Manga manga Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Manga uscite-prossimo-trimestre-manga",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 23/12/2026",
    "brands": ""
   },
   {
-   "name": "Marvel: Sambro &#8211; Spider-Man Peluche 30Cm In Azione",
-   "cats": "Merchandising merchandising Peluche peluche",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Sambro · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 20/03/2023",
+   "name": "Inceneritore (L&#8217;)",
+   "cats": "Blu-Ray blu-ray Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
+   "attrs": "Numero supporti: 1 · Durata: 103 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Oblivion · Formato video: Wide Screen · Formato audio: Stereo · Anno: 1984 · Genere: Film - Horror · Regista: Pier Francesco Boscaro degli Ambrosi · Altri ruoli: Richard Benson,Flavio Bucci,Ida Di Benedetto · Lingue: Italiano · Sottotitoli: Francese,Inglese,Italiano,Spagnolo · Contenuti extra: Interviste,Presentazione · Data di uscita: 15/09/2026",
+   "brands": ""
+  },
+  {
+   "name": "Manga Issho. All Star 2026",
+   "cats": "Comics comics Manga manga Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Star Comics · Formato video:  · Formato audio:  · Anno: 0 · Genere: Libri - Manga · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 27/10/2026",
    "brands": ""
   }
  ]
