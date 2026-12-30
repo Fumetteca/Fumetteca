@@ -1,42 +1,52 @@
 {
- "updated": "2026-12-29T13:03:40.360Z",
- "panini": [],
+ "updated": "2026-12-30T12:19:00.257Z",
+ "panini": [
+  {
+   "url": "https://www.panini.it/shp_ita_it/world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-9-mworl009isbn-it08.html",
+   "bytes": 277705,
+   "title": "World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat 9 | Panini",
+   "og": "World&#x27;s&#x20;Finest&#x20;Assassin&#x20;Gets&#x20;Reincarnated&#x20;in&#x20;Another&#x20;World&#x20;as&#x20;an&#x20;Aristocrat&#x20;9",
+   "ogImage": "https://www.panini.it/media/catalog/product/M/W/MWORL009ISBN_0.jpg?quality=80&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=265&amp;width=265&amp;canvas=265:265",
+   "ldjson": "\n    {\"@context\":\"https://schema.org/\",\"@type\":\"Product\",\"name\":\"World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat 9\",\"image\":\"https://www.panini.it/media/catalog/product/M/W/MWORL009ISBN_0.jpg\",\"description\":\"<p>LUGH è PRONTO A SCONVOLGERE GLI EQUILIBRI DEL REGNO. Lugh vuole eliminare il principe Likura, ormai d i ve n t a t o u n i n e r m e burattino della demoniaca Mina. Riuscirà a portare a termine la missione affidatagli dall’influente quanto pericoloso Ducato dei Romalung senza svelare tutte le sue carte?</p>\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Panini\"},\"itemCondition\":\"https://schema.org/NewCondition\",\"url\":\"https://www.panini.it/shp_ita_it/world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-9-mworl009isbn-it08.html\",\"offers\":{\"@type\":\"Offer\",\"@context\":\"https://schema.org/\",\"price\":7.5,\"availability\":\"https://schema.org/InStock\",\"priceCurrency\":\"EUR\",\"priceValidUntil\":\"2154-12-30 23:00:00\",\"url\":\"https://www.panini.it/shp_ita_it/world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-9-mworl009isbn-it08.html\",\"gtin13\":null}}",
+   "near": [
+    "ys Rat-Man Conan Harry Potter Universe Peanuts Tipologia Panini Comics Pocket Variant ed Esclusive Edizioni da Collezion",
+    "mao Sumeragi, Reia, Rui Tsukiyo Data di uscita: 17 dic 2026 Tipo prodotto: Fumetti Pagine: 176 Formato: 13X18 Contiene: ",
+    "ita: 17 dic 2026 Tipo prodotto: Fumetti Pagine: 176 Formato: 13X18 Contiene: Sekai Saikou no Ansatsusha, Isekai Kizoku n",
+    "2026 Tipo prodotto: Fumetti Pagine: 176 Formato: 13X18 Contiene: Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei Sur",
+    "racover Interni: Bianco e Nero / Colori ISBN: 9791221963557 Il prodotto è consegnabile nei seguenti paesi: Italia, San M"
+   ]
+  }
+ ],
  "paniniVuote": [],
  "dynit": [
   {
-   "name": "S. Darko",
+   "name": "Sui Ishida &#8211; Tokyo Ghoul:Re. Ediz. Deluxe #04",
+   "cats": "Manga manga Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
+   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Edizioni BD · Formato video:  · Formato audio:  · Anno: 0 · Genere: Libri - Manga · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 18/12/2026",
+   "brands": ""
+  },
+  {
+   "name": "Sui Ishida &#8211; Tokyo Ghoul:Re. Ediz. Deluxe #01",
+   "cats": "Manga manga Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
+   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Edizioni BD · Formato video:  · Formato audio:  · Anno: 0 · Genere: Libri - Manga · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 02/10/2026",
+   "brands": ""
+  },
+  {
+   "name": "Vendetta Di Gwangi (La)",
    "cats": "Blu-Ray blu-ray Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 103 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Mondo Home · Formato video: Wide Screen · Formato audio: DTS · Anno: 2009 · Genere: Film - Giallo/Thriller · Regista: Chris Fisher · Altri ruoli: Elizabeth Berkley,Daveigh Chase,Matthew Davis,Briana Evigan · Lingue: Inglese,Italiano · Sottotitoli: Italiano per i non udenti · Contenuti extra:  · Data di uscita: 05/12/2012",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: A &amp; R Productions · Formato video:  · Formato audio:  · Anno: 1969 · Genere: Film - Fantascienza · Regista: James O'Connolly · Altri ruoli: Richard Carlson,James Franciscus,Gila Golan · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 15/10/2021",
    "brands": ""
   },
   {
-   "name": "Scream (2022)",
-   "cats": "Dvd dvd Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 114 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Paramount · Formato video: Wide Screen · Formato audio:  · Anno: 2022 · Genere: Film - Horror · Regista: Matt Bettinelli-Olpin,Tyler Gillett · Altri ruoli: David Arquette,Neve Campbell,Courtney Cox · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 19/04/2022",
+   "name": "Spider Baby",
+   "cats": "Blu-Ray blu-ray Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
+   "attrs": "Numero supporti: 1 · Durata: 86 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Freak Video · Formato video: Wide Screen · Formato audio: Stereo · Anno: 1968 · Genere: Film - Comico/Commedia · Regista: Jack Hill · Altri ruoli: Jill Banner,Carol Ohmart · Lingue: Inglese · Sottotitoli: Francese,Inglese,Italiano,Spagnolo · Contenuti extra: Presentazione,Scene Eliminate,Titoli Di Testa Alternativi,Trailers · Data di uscita: 16/12/2026",
    "brands": ""
   },
   {
-   "name": "Pokemon: Pikachu Neon (T-Shirt Bambino 7-8 Years)",
-   "cats": "Merchandising merchandising T-Shirt t-shirt",
-   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Abbigliamento · Marca: Fashion UK · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 23/08/2021",
-   "brands": ""
-  },
-  {
-   "name": "Ammitsu &#8211; Stella Next To Me #03",
-   "cats": "Manga manga Prossime Uscite prossime-uscite",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 16/04/2027",
-   "brands": ""
-  },
-  {
-   "name": "Marvel: Dulcop Bolle Di Sapone &#8211; Pistola Bolle Con Luci Media &#8211; Spider-Man &#8211; Blister 1 Pz 60 Ml",
-   "cats": "Bolle Di Sapone bolle-di-sapone Merchandising merchandising",
-   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Dulcop · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 25/05/2016",
-   "brands": ""
-  },
-  {
-   "name": "Asterix: Plastoy &#8211; Obelix Carrying A Boar Figurine",
-   "cats": "Merchandising merchandising",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Plastoy · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 18/01/2023",
+   "name": "Kiki &#8211; Consegne A Domicilio",
+   "cats": "Anime anime Dvd dvd",
+   "attrs": "Numero supporti: 1 · Durata: 99 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Lucky Red · Formato video: Wide Screen · Formato audio: Dolby Digital Stereo · Anno: 1989 · Genere: Animazione giapponese · Regista: Hayao Miyazaki · Altri ruoli: Joe Hisaishi · Lingue: Giapponese,Italiano · Sottotitoli: Italiano,Italiano per i non udenti · Contenuti extra: Storyboard,Trailers · Data di uscita: 23/10/2013",
    "brands": ""
   },
   {
@@ -46,45 +56,27 @@
    "brands": ""
   },
   {
-   "name": "Spongebob: Funko Mystery Minis (Assortimento)",
-   "cats": "Merchandising merchandising",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Funko · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 17/08/2024",
+   "name": "Toru Fujisawa &#8211; Soul Reviver South #03",
+   "cats": "Manga manga Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Manga uscite-prossimo-trimestre-manga",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 10/02/2027",
    "brands": ""
   },
   {
-   "name": "Sleep",
-   "cats": "Dvd dvd Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 90 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Tucker Film · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 2023 · Genere: Film - Horror · Regista: Jason Yu · Altri ruoli: Lee Sun-kyun,Jung Yu-mi · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 12/11/2026",
-   "brands": ""
-  },
-  {
-   "name": "Serpente E l&#8217;Arcobaleno (Il)",
-   "cats": "Blu-Ray blu-ray Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 94 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Pulp Video · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 1987 · Genere: Film - Horror · Regista: Wes Craven · Altri ruoli: Brad Fiedel,Bill Pullman,Cathy Tyson,Paul Winfield · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra:  · Data di uscita: 04/02/2014",
-   "brands": ""
-  },
-  {
-   "name": "Terrore Sul Mondo (Il)",
+   "name": "Matango Il Mostro",
    "cats": "Dvd dvd Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 75 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video: Full Screen · Formato audio: Dolby Digital 5.1 · Anno: 1956 · Genere: Film - Horror · Regista: John Sherwood · Altri ruoli: Jeff Morrow,Gregg Palmer,Rex Reason,Leigh Snowden · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra: Commento Audio,Photogallery,Trailers · Data di uscita: 05/06/2012",
+   "attrs": "Numero supporti: 1 · Durata: 89 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 1963 · Genere: Film - Fantascienza · Regista: Ishiro Honda · Altri ruoli: Akira Kubo,Kumi Mizuno · Lingue: Giapponese,Italiano · Sottotitoli: Italiano · Contenuti extra: Photogallery,Trailers · Data di uscita: 03/11/2010",
    "brands": ""
   },
   {
-   "name": "In A Violent Nature (Blu-Ray+Dvd)",
+   "name": "Christmas Carol (A)",
    "cats": "Blu-Ray blu-ray Live Action live-action",
-   "attrs": "Numero supporti: 2 · Durata: 94 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Blue Swan · Formato video: Wide Screen · Formato audio:  · Anno: 2024 · Genere: Film - Horror · Regista: Chris Nash · Altri ruoli: Ry Barrett,Reece Presley,Lauren-Marie Taylor · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 13/03/2025",
+   "attrs": "Numero supporti: 1 · Durata: 98 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Walt Disney Company (The) · Formato video: Wide Screen · Formato audio:  · Anno: 2009 · Genere: Film - Fantastico · Regista: Robert Zemeckis · Altri ruoli: Jim Carrey,Cary Elwes,Colin Firth,Bob Hoskins,Gary Oldman,Alan Silvestri,Robin Wright · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 06/11/2024",
    "brands": ""
   },
   {
-   "name": "Rick And Morty: Characters (Desk Mat / Tappetino Da Scrivania)",
-   "cats": "Desk Mat desk-mat Merchandising merchandising",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Pyramid · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 26/03/2025",
-   "brands": ""
-  },
-  {
-   "name": "Mad Max &#8211; Oltre La Sfera Del Tuono",
-   "cats": "Blu-Ray blu-ray Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 102 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Warner Home Video · Formato video:  · Formato audio:  · Anno: 1985 · Genere: Film - Fantascienza · Regista: George Miller · Altri ruoli: Mel Gibson,Maurice Jarre,George Ogilvie,Tina Turner · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 15/04/2015",
+   "name": "Thx1138 / Uomo Che Fuggi&#8217; Dal Futuro (L&#8217;)",
+   "cats": "Dvd dvd Live Action live-action",
+   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: DVD · Marca: Warner Bros. · Formato video:  · Formato audio:  · Anno: 1970 · Genere: Film - Fantascienza · Regista: George Lucas · Altri ruoli: Robert Duvall,Donald Pleasence,Lalo Schifrin · Lingue: Francese,Inglese,Italiano · Sottotitoli: Arabo,Bulgaro,Francese,Inglese,Italiano,Olandese,Rumeno,Spagnolo,Tedesco · Contenuti extra:  · Data di uscita: 13/09/2004",
    "brands": ""
   },
   {
@@ -94,63 +86,87 @@
    "brands": ""
   },
   {
-   "name": "Dragon Ball: Plastoy &#8211; Son Goku Special Edition (Money Box / Salvadanaio)",
-   "cats": "Merchandising merchandising Salvadanai salvadanai",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Plastoy · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 30/11/2021",
+   "name": "Asian Art: The Good Gift &#8211; (Magnet + Magnetic Bookmark + Mug / Magnete + Tazza)",
+   "cats": "Gift Sets gift-sets Merchandising merchandising",
+   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Good Gift (The) · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 30/11/2022",
    "brands": ""
   },
   {
-   "name": "Yuki Kanamaru &#8211; More Than A Married Couple But Not Lovers #01",
-   "cats": "Manga manga Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Manga uscite-prossimo-trimestre-manga",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 20/01/2027",
+   "name": "Slime: ABYstyle &#8211; Rimuru (Mug 3D / Tazza)",
+   "cats": "Merchandising merchandising Tazze 3D Shaped tazze-3d-shaped",
+   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: ABYstyle · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 31/12/2022",
    "brands": ""
   },
   {
-   "name": "Allegiant &#8211; The Divergent Series (SE)",
+   "name": "My Hero Academia: ABYstyle &#8211; Izuku &#038; Bakugo (Large Glass 400ml / Bicchiere)",
+   "cats": "Bicchieri bicchieri Merchandising merchandising",
+   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: ABYstyle · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 17/12/2020",
+   "brands": ""
+  },
+  {
+   "name": "Noble NN4536 &#8211; Dc Comics: Batman &#8211; Dark Knight (Set Da Collezione)",
+   "cats": "Merchandising merchandising Replica replica",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Noble Collection · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 28/03/2018",
+   "brands": ""
+  },
+  {
+   "name": "Gabby&#8217;S Dollhouse: Vadobag &#8211; Unlimited Adventure (Backpack / Zaino)",
+   "cats": "Merchandising merchandising Zaini zaini",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Vadobag · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 15/01/2025",
+   "brands": ""
+  },
+  {
+   "name": "Sesto Giorno (Il)",
    "cats": "Blu-Ray blu-ray Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Eagle Pictures · Formato video:  · Formato audio:  · Anno: 2016 · Genere: Film - Fantascienza · Regista: Robert Schwentke · Altri ruoli: Theo James,Miles Teller,Naomi Watts,Shailene Woodley · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 03/08/2016",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Sony Pictures · Formato video: Wide Screen · Formato audio:  · Anno: 2000 · Genere: Film - Fantascienza · Regista: Roger Spottiswoode · Altri ruoli: Robert Duvall,Trevor Rabin,Michael Rapaport,Michael Rooker,Arnold Schwarzenegger · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 16/04/2019",
    "brands": ""
   },
   {
-   "name": "Masters Of The Universe: Funko Pop! Television &#8211; Jumbo &#8211; Skeletor (Vinyl Figure 998)",
+   "name": "Cabal",
+   "cats": "Blu-Ray blu-ray Live Action live-action Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
+   "attrs": "Numero supporti: 1 · Durata: 110 · Vm: Vietato ai minori di anni 14 · Origine: Italia · Formato: Blu-Ray · Marca: Eagle Pictures · Formato video: Wide Screen · Formato audio: DTS · Anno: 1990 · Genere: Film - Horror · Regista: Clive Barker · Altri ruoli: Anne Bobby,David Cronenberg,Danny Elfman,Craig Sheffer · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 21/10/2026",
+   "brands": ""
+  },
+  {
+   "name": "Marvel: Funko Pop! &#8211; Thor Love And Thunder &#8211; Thor (Vinyl Figure 1040)",
    "cats": "Merchandising merchandising",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Funko · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 07/04/2026",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Funko · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 22/07/2022",
    "brands": ""
   },
   {
-   "name": "Eiichiro Oda &#8211; Io Sono One Piece #03",
+   "name": "Fullmetal Alchemist: La Sacra Stella Di Milos (First Press) (4K Ultra Hd+Blu-Ray)",
+   "cats": "Anime anime Blu-Ray 4K blu-ray-4k Prossime Uscite prossime-uscite Uscite Prossimo trimestre uscite-prossimo-trimestre Uscite Prossimo trimestre Anime uscite-prossimo-trimestre-anime",
+   "attrs": "Numero supporti: 2 · Durata: 110 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray 4K Uhd · Marca: Dynit · Formato video: Wide Screen · Formato audio: DTS · Anno: 0 · Genere: Animazione giapponese · Regista: Kazuya Murata · Altri ruoli:  · Lingue: Giapponese,Italiano · Sottotitoli: Italiano · Contenuti extra: Booklet,Featurette,Making Of,Trailers · Data di uscita: 17/03/2027",
+   "brands": ""
+  },
+  {
+   "name": "Blue Lock: Plastoy &#8211; Bachira (Money Box / Salvadanaio)",
+   "cats": "Merchandising merchandising Promo ultimi 6 mesi promo-ultimi-6-mesi Salvadanai salvadanai",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Plastoy · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 31/07/2026",
+   "brands": ""
+  },
+  {
+   "name": "Masami Kurumada &#8211; Noi Siamo I Cavalieri Dello Zodiaco #02",
    "cats": "Libri libri Manga manga Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
    "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Mondadori · Formato video:  · Formato audio:  · Anno: 0 · Genere: Libri - Manga · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 27/10/2026",
    "brands": ""
   },
   {
-   "name": "Marvel: Pyramid &#8211; Kawaii &#8211; Avengers -Mug- (Tazza)",
-   "cats": "Merchandising merchandising Tazze tazze",
-   "attrs": "Numero supporti: 0 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Pyramid · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 17/03/2016",
+   "name": "Dc Comics: Funko Pop! Heroes &#8211; Batman 1989 (Vinyl Figure 275)",
+   "cats": "Merchandising merchandising",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Funko · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 07/04/2026",
    "brands": ""
   },
   {
-   "name": "Zona Morta (La)",
+   "name": "Marvel: Hasbro &#8211; Thor &#8211; 4 Legends Cracked 2 (Movie Character)",
+   "cats": "Action Figures action-figures Merchandising merchandising",
+   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Merchandising · Marca: Hasbro · Formato video:  · Formato audio:  · Anno: 0 · Genere: Merchandising - Anime/Manga/Comics · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 26/04/2022",
+   "brands": ""
+  },
+  {
+   "name": "Cavaliere Del Male (Il)",
    "cats": "Dvd dvd Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 103 · Vm:  · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video:  · Formato audio:  · Anno: 1983 · Genere: Film - Horror · Regista: David Cronenberg · Altri ruoli: Brooke Adams,Colleen Dewhurst,Michael Kamen,Herbert Lom,Martin Sheen,Tom Skerritt,Christopher Walken · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 04/11/2014",
-   "brands": ""
-  },
-  {
-   "name": "Jin Nanami / Tsukiko &#8211; Shrink &#8211; Yowai Medico Psichiatra #14",
-   "cats": "Manga manga Novità novita Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 1 · Durata: 0 · Vm:  · Origine: Italia · Formato: Libri · Marca: Dynit · Formato video:  · Formato audio:  · Anno: 0 · Genere:  · Regista:  · Altri ruoli:  · Lingue:  · Sottotitoli:  · Contenuti extra:  · Data di uscita: 23/12/2026",
-   "brands": ""
-  },
-  {
-   "name": "Vampiri Amanti",
-   "cats": "Dvd dvd Live Action live-action",
-   "attrs": "Numero supporti: 1 · Durata: 90 · Vm: Per tutti · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video: Wide Screen · Formato audio:  · Anno: 1970 · Genere: Film - Horror · Regista: Roy Ward Baker · Altri ruoli: George Cole,Peter Cushing,Ingrid Pitt · Lingue: Inglese,Italiano · Sottotitoli: Italiano · Contenuti extra:  · Data di uscita: 06/06/2017",
-   "brands": ""
-  },
-  {
-   "name": "Star Wars &#8211; Gli Ultimi Jedi (2 Blu-Ray)",
-   "cats": "Blu-Ray blu-ray Live Action live-action Promo ultimi 6 mesi promo-ultimi-6-mesi",
-   "attrs": "Numero supporti: 2 · Durata: 152 · Vm: Per tutti · Origine: Italia · Formato: Blu-Ray · Marca: Walt Disney Company (The) · Formato video: Wide Screen · Formato audio:  · Anno: 2017 · Genere: Film - Fantascienza · Regista: Rian Johnson · Altri ruoli: Adam Driver,Carrie Fisher,Mark Hamill,Lupita Nyong'o,Daisy Ridley · Lingue: Italiano · Sottotitoli:  · Contenuti extra:  · Data di uscita: 27/08/2026",
+   "attrs": "Numero supporti: 1 · Durata: 92 · Vm: Vietato ai minori di anni 14 · Origine: Italia · Formato: DVD · Marca: Pulp Video · Formato video: Wide Screen · Formato audio: Dolby Digital 5.1 · Anno: 1995 · Genere: Film - Horror · Regista: Gilbert Adler · Altri ruoli: William Sadler,Billy Zane · Lingue: Inglese · Sottotitoli: Italiano · Contenuti extra:  · Data di uscita: 26/08/2015",
    "brands": ""
   }
  ]
